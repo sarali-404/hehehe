@@ -1,0 +1,14 @@
+{
+  "name": "birthday-celebration",
+  "version": "1.0.0",
+  "description": "Animated birthday webpage for brother's 30th birthday",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'",
+    "start": "npx serve ."
+  },
+  "keywords": ["birthday", "animation", "celebration", "static"],
+  "author": "You",
+  "license": "MIT"
+}
